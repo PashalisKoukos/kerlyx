@@ -1,0 +1,11 @@
+{
+  "name": "local-lab-peer",
+  "interface_name": "kerlyx0",
+  "endpoint": "127.0.0.1:51820",
+  "allowed_ips": "10.66.66.0/24",
+  "client_address": "10.66.66.2/32",
+  "dns": "1.1.1.1",
+  "public_key": "REPLACE_WITH_PEER_PUBLIC_KEY=",
+  "private_key_path": "",
+  "mtu": 1420
+}

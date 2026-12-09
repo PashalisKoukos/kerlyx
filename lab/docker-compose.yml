@@ -1,0 +1,24 @@
+services:
+  wg-local-peer:
+    image: linuxserver/wireguard:latest
+    container_name: kerlyx-wg-lab
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Athens
+      - SERVERURL=127.0.0.1
+      - SERVERPORT=51820
+      - PEERS=kerlyx-client
+      - PEERDNS=1.1.1.1
+      - INTERNAL_SUBNET=10.66.66.0
+      - ALLOWEDIPS=10.66.66.0/24
+    ports:
+      - "51820:51820/udp"
+    volumes:
+      - ./wg-config:/config
+    sysctls:
+      - net.ipv4.conf.all.src_valid_mark=1
+    restart: unless-stopped
