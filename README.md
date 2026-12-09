@@ -6,6 +6,8 @@
 [![Docker Lab: WSL2](https://img.shields.io/badge/lab-Docker%20%2F%20WSL2-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![Tests: pytest](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
 
+<img width="2048" height="512" alt="image" src="https://github.com/user-attachments/assets/7002f10a-fd0d-48bc-b58e-b21cf7f08142" />
+
 **Kerlyx** is a modular Windows desktop WireGuard tunnel controller built in Python (`src` layout). It supports both a local mock driver for UI/state-machine testing and a real `WindowsWireGuardDriver` integrated with `wireguard.exe` and `wg.exe` (requiring Administrator privileges).
 
 ---
