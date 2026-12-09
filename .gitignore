@@ -1,0 +1,22 @@
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets, local WireGuard configs & runtime logs
+*.key
+*.priv
+*.conf
+secrets/
+logs/
+
+# IDEs
+.idea/
+*.iml
